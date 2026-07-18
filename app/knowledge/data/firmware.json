@@ -1,0 +1,49 @@
+[
+  {
+    "title": "iOS 18.2 更新内容",
+    "content": "iOS 18.2 于 2024 年 12 月 11 日发布，版本号 22C152。主要更新内容: 1) Apple Intelligence 功能增强，包括 Genmoji 自定义表情生成、Image Playground 图像生成工具。2) 集成 ChatGPT，Siri 可以调用 ChatGPT 回答复杂问题。3) 视觉智能功能，使用相机识别物体和文字。4) 查找功能增强，可与航空公司共享 AirTag 位置。5) 邮件应用分类改进。6) Safari 浏览器增强。包含重要安全更新。",
+    "category": "firmware",
+    "version": "18.2",
+    "status": "signed"
+  },
+  {
+    "title": "iOS 18.1 更新内容",
+    "content": "iOS 18.1 于 2024 年 10 月 28 日发布，版本号 22B83。主要更新内容: 1) Apple Intelligence 首批功能上线（仅限 iPhone 15 Pro 及以上），包括写作工具、通知摘要、邮件摘要、照片清理功能。2) 通话录音功能。3) RCS 消息协议支持。4) AirPods Pro 2 听力健康功能。5) 控制中心自定义改进。包含重要安全更新。",
+    "category": "firmware",
+    "version": "18.1",
+    "status": "signed"
+  },
+  {
+    "title": "iOS 18.0 更新内容",
+    "content": "iOS 18 于 2024 年 9 月 16 日发布，版本号 22A3354。重大更新内容: 1) 主屏幕自定义，图标可自由排列，支持深色模式和色调。2) 锁定屏幕自定义按钮。3) 控制中心重新设计，支持多页和自定义布局。4) 照片应用重大重新设计。5) iMessage 新增文字效果和 Tapback 表情。6) 邮件应用分类。7) Safari 浏览器Highlights 功能。8) 游戏模式。9) 密码应用独立。包含重要安全更新。",
+    "category": "firmware",
+    "version": "18.0",
+    "status": "unsigned"
+  },
+  {
+    "title": "iOS 17.4 更新内容",
+    "content": "iOS 17.4 于 2024 年 3 月 5 日发布，版本号 21E219。主要更新内容: 1) 欧盟地区 App Store 更改，支持第三方应用商店和支付方式。2) Podcast 转录功能，可自动生成文字稿。3) 新增 Emoji 表情。4) iMessage 安全增强。5) Siri 改进。6) 电池健康显示改进。7) 安全漏洞修复。包含重要安全更新。",
+    "category": "firmware",
+    "version": "17.4",
+    "status": "unsigned"
+  },
+  {
+    "title": "iOS 17.0 更新内容",
+    "content": "iOS 17 于 2023 年 9 月 18 日发布，版本号 21A329。重大更新内容: 1) 待机显示（StandBy），充电时横屏显示时钟、照片、小组件。2) NameDrop，两台 iPhone 靠近即可交换联系人。3) 交互式小组件，可直接在小组件上操作。4) 键盘改进，自动纠正更智能。5) Journal 日记应用（17.2 引入）。6) 隔空投送改进，支持互联网传输。7) Siri 唤醒词简化为 Siri。8) 检查签到功能，通知家人安全到达。包含重要安全更新。",
+    "category": "firmware",
+    "version": "17.0",
+    "status": "unsigned"
+  },
+  {
+    "title": "iOS 降级与签名机制说明",
+    "content": "iOS 降级是指将设备系统从高版本刷回低版本。苹果通过签名（SHSH）机制控制可安装的 iOS 版本。当苹果关闭某个版本的签名后，就无法再刷入该版本。通常新版本发布后 1-2 周，旧版本就会关闭签名。查询签名状态可访问 ipsw.me 网站。降级前必须: 1) 确认目标版本仍在签名。2) 备份所有数据。3) 下载正确的 IPSW 固件文件。4) 使用电脑（iTunes/Finder）进行恢复。注意: 降级会清除所有数据，无法保留。A12 及以上芯片的设备降级限制更多。",
+    "category": "firmware",
+    "version": "general"
+  },
+  {
+    "title": "iOS 16 主要功能",
+    "content": "iOS 16 于 2022 年 9 月发布。主要功能: 1) 锁定屏幕自定义，支持字体、颜色、小组件。2) 锁定屏幕壁纸画廊。3) 通知从底部显示。4) 实时活动，锁屏显示实时信息。5) iMessage 编辑和撤回。6) 邮件定时发送和撤回。7) Safari 共享标签页组。8) 实况文本视频支持。9) 一键抠图功能。10) 被盗设备保护（16.3 引入）。初始支持设备: iPhone 8 及以上。",
+    "category": "firmware",
+    "version": "16.0"
+  }
+]

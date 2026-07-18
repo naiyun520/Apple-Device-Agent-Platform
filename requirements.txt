@@ -1,0 +1,28 @@
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.18
+
+# LangChain & LangGraph
+langchain>=0.3.0
+langchain-openai>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+
+# Vector Store — Milvus (替代 FAISS)
+pymilvus>=2.4.0
+milvus-lite>=2.4.0
+
+# Database — MySQL
+sqlalchemy>=2.0.0
+aiomysql>=0.2.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+httpx>=0.28.0
+sse-starlette>=2.0.0
+
+# Text Splitter
+langchain-text-splitters>=0.3.0

@@ -1,0 +1,66 @@
+[
+  {
+    "title": "iPhone 15 Pro Max 详细规格",
+    "content": "iPhone 15 Pro Max 是苹果于 2023 年 9 月发布的旗舰手机。搭载 A17 Pro 芯片，这是首款 3nm 工艺的手机芯片。配备 6.7 英寸 Super Retina XDR OLED 屏幕，分辨率 2796 x 1290。后置 48MP 主摄 + 12MP 超广角 + 12MP 5 倍光学变焦长焦三摄系统。首次采用 USB-C 接口，支持 USB 3 传输速度。支持操作按钮（Action Button）替代静音开关。电池续航最长可达 29 小时视频播放。重量 221g。支持 IP68 防水。存储选项: 256GB、512GB、1TB。",
+    "category": "devices",
+    "model": "iPhone 15 Pro Max",
+    "chip": "A17 Pro",
+    "release_year": "2023"
+  },
+  {
+    "title": "iPhone 15 Pro 详细规格",
+    "content": "iPhone 15 Pro 是苹果于 2023 年 9 月发布的高端手机。搭载 A17 Pro 芯片，3nm 工艺。配备 6.1 英寸 Super Retina XDR OLED 屏幕，分辨率 2556 x 1179。后置 48MP 主摄 + 12MP 超广角 + 12MP 3 倍光学变焦长焦三摄系统。USB-C 接口，USB 3 速度。操作按钮。电池续航最长可达 23 小时视频播放。重量 187g。存储选项: 128GB、256GB、512GB、1TB。",
+    "category": "devices",
+    "model": "iPhone 15 Pro",
+    "chip": "A17 Pro",
+    "release_year": "2023"
+  },
+  {
+    "title": "iPhone 15 详细规格",
+    "content": "iPhone 15 是苹果于 2023 年 9 月发布的标准版手机。搭载 A16 Bionic 芯片。配备 6.1 英寸 Super Retina XDR OLED 屏幕，分辨率 2556 x 1179。后置 48MP 主摄 + 12MP 超广角双摄系统。USB-C 接口。灵动岛（Dynamic Island）。电池续航最长可达 20 小时视频播放。重量 171g。存储选项: 128GB、256GB、512GB。",
+    "category": "devices",
+    "model": "iPhone 15",
+    "chip": "A16 Bionic",
+    "release_year": "2023"
+  },
+  {
+    "title": "iPhone 14 Pro Max 详细规格",
+    "content": "iPhone 14 Pro Max 是苹果于 2022 年 9 月发布的旗舰手机。搭载 A16 Bionic 芯片。配备 6.7 英寸 Super Retina XDR OLED 屏幕，支持 ProMotion 自适应刷新率（最高 120Hz）和常亮显示。首次引入灵动岛（Dynamic Island）。后置 48MP 主摄 + 12MP 超广角 + 12MP 3 倍长焦三摄。Lightning 接口。电池续航最长可达 29 小时视频播放。重量 240g。支持车祸检测和卫星 SOS 紧急联络。存储: 128GB、256GB、512GB、1TB。",
+    "category": "devices",
+    "model": "iPhone 14 Pro Max",
+    "chip": "A16 Bionic",
+    "release_year": "2022"
+  },
+  {
+    "title": "iPhone 13 详细规格",
+    "content": "iPhone 13 是苹果于 2021 年 9 月发布的手机。搭载 A15 Bionic 芯片。配备 6.1 英寸 Super Retina XDR OLED 屏幕，分辨率 2532 x 1170。后置 12MP 主摄 + 12MP 超广角双摄，支持传感器位移式光学防抖。Lightning 接口。电池续航最长可达 19 小时视频播放。重量 174g。支持 IP68 防水。存储: 128GB、256GB、512GB。初始系统 iOS 15。",
+    "category": "devices",
+    "model": "iPhone 13",
+    "chip": "A15 Bionic",
+    "release_year": "2021"
+  },
+  {
+    "title": "iPhone 12 详细规格",
+    "content": "iPhone 12 是苹果于 2020 年 10 月发布的手机。搭载 A14 Bionic 芯片，首款 5nm 工艺手机芯片。配备 6.1 英寸 Super Retina XDR OLED 屏幕，分辨率 2532 x 1170。后置 12MP 主摄 + 12MP 超广角双摄。Lightning 接口。支持 MagSafe 磁吸充电。电池续航最长可达 17 小时视频播放。重量 164g。支持 5G 网络。存储: 64GB、128GB、256GB。初始系统 iOS 14。",
+    "category": "devices",
+    "model": "iPhone 12",
+    "chip": "A14 Bionic",
+    "release_year": "2020"
+  },
+  {
+    "title": "iPad Pro M4 详细规格",
+    "content": "iPad Pro M4 是苹果于 2024 年 5 月发布的旗舰平板电脑。搭载 Apple M4 芯片。首次采用 OLED 屏幕（Ultra Retina XDR），提供 11 英寸和 13 英寸两个版本。支持 ProMotion 自适应刷新率。后置 12MP 广角摄像头。USB-C 接口，支持 Thunderbolt / USB 4。支持 Apple Pencil Pro 和妙控键盘。电池续航最长可达 10 小时。存储: 256GB、512GB、1TB、2TB。",
+    "category": "devices",
+    "model": "iPad Pro M4",
+    "chip": "Apple M4",
+    "release_year": "2024"
+  },
+  {
+    "title": "MacBook Air M3 详细规格",
+    "content": "MacBook Air M3 是苹果于 2024 年 3 月发布的轻薄笔记本电脑。搭载 Apple M3 芯片。提供 13.6 英寸和 15.3 英寸两个版本，Liquid Retina 显示屏。1080p FaceTime HD 摄像头。电池续航最长可达 18 小时。MagSafe 3 充电接口，2 个 Thunderbolt / USB 4 端口，3.5mm 耳机孔。支持 Wi-Fi 6E 和蓝牙 5.3。重量: 13 英寸 1.24kg，15 英寸 1.51kg。存储: 256GB、512GB、1TB、2TB。初始系统 macOS Sonoma。",
+    "category": "devices",
+    "model": "MacBook Air M3",
+    "chip": "Apple M3",
+    "release_year": "2024"
+  }
+]
